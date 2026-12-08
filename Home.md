@@ -1,34 +1,16 @@
-# forex-pytory Wiki
+# forex-pytory Documentation
 
-`forex-pytory` is a Python library, CLI (`forex-scraper`), and Model Context Protocol server (`forex-mcp`) for extracting structured economic calendar events across Forex, Cryptocurrency, Energy, and Precious Metals markets.
-
----
-
-## Navigation
-
-- [[CLI Reference|CLI-Reference]] — Terminal flags, date ranges, timezone localization, filtering, exports, and daemon watch mode.
-- [[Python SDK|Python-SDK]] — Synchronous scrapers, `AsyncCalendarClient`, `TTLCache`, `export_events`, and `poll_and_notify`.
-- [[MCP Server|MCP-Server]] — `forex-mcp` tools, `calendar://{source}/{date}` resources, `PYTORY_MCP_NAMESPACE`, and Claude Desktop / LangChain / n8n recipes.
+An open-source economic data infrastructure toolkit for economic calendar collection, historical observations, point-in-time analysis, financial research, and AI integrations.
 
 ---
 
-## Supported Markets
+## Sections
 
-| Market | Portal | CLI `--source` |
-| :--- | :--- | :--- |
-| Forex | ForexFactory | `forex` |
-| Crypto | CryptoCraft | `crypto` |
-| Energy | EnergyExch | `energy` |
-| Metals | MetalsMine | `metals` |
-
----
-
-## Installation
-
-```bash
-# Homebrew
-brew install AtaCanYmc/tap/forex-pytory
-
-# uv / pip
-pip install forex-pytory
-```
+- [Getting Started](getting-started.md) — Installation, Python compatibility, extras (`mcp`, `parquet`, `dev`), and quick start.
+- [Python SDK](usage/library.md) — Synchronous scrapers, `AsyncCalendarClient`, `TTLCache`, `export_events`, `run_backfill`, and `poll_and_notify`.
+- [CLI Reference](usage/cli.md) — Complete `forex-scraper` flags, date ranges, timezones, filters, exports, and watch mode.
+- [Economic Intelligence](intelligence.md) — `IndicatorRegistry`, `Decimal` surprise calculations, `HistoricalQueryEngine`, and point-in-time `as_of` semantics.
+- [Operations & Collector](operations.md) — Persistent local collector (`generate_web_data.py`), `fcntl.flock`, SQLite WAL backup/restore, and manifest integrity.
+- [MCP Integration](usage/mcp.md) — `forex-mcp` server, `calendar://{source}/{date}` resources, and Claude Desktop / LangChain / n8n recipes.
+- [Supported Scrapers](scrapers.md) — ForexFactory, CryptoCraft, EnergyExch, MetalsMine, and timezone registry.
+- [Contributing](contributing.md) — Development setup, testing, and release process.
